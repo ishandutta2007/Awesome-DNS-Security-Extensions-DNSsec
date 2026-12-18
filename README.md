@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare DNS & One-Click DNSSEC](https://cloudflare.com)**  
-
-  Global Anycast authoritative DNS platform offering one-click DNSSEC activation, automatic ECDSA P-256 zone signing, automated key rotation, and DS record provisioning for Cloudflare Registrar domains.
-
-
-
-- **[Amazon Route 53](https://amazon.com)**  
-
-  Highly available cloud DNS web service supporting DNSSEC signing for public hosted zones backed by AWS KMS Customer Managed Keys (CMKs) and DNSSEC validation for Route 53 Resolver.
-
-
-
-- **[IBM NS1 Connect (formerly NS1)](https://ibm.com)**  
-
-  Enterprise managed DNS and traffic steering platform featuring automated DNSSEC key management, API-driven DS record updates, and Pulsar intelligent routing.
-
-
-
-- **[Google Cloud DNS](https://google.com)**  
-
-  Scalable, resilient Anycast DNS service providing managed DNSSEC signing with customizable algorithms (ECDSAP256SHA256, RSASHA256), NSEC3 denial-of-existence, and automatic key rotation.
-
-
-
-- **[Microsoft Azure DNS](https://microsoft.com)**  
-
-  Cloud-native authoritative DNS hosting service supporting standards-compliant DNSSEC zone signing, automated key management, and seamless Azure Resource Manager integration.
-
-
-
-- **[DNSimple](https://dnsimple.com)**  
-
-  Developer-friendly DNS hosting and domain registrar platform offering one-click DNSSEC setup, automatic DS record synchronization, and a rich REST API for automated certificate/DANE workflows.
-
-
-
-- **[easyDNS](https://easydns.com)**  
-
-  Managed authoritative DNS provider supporting automated DNSSEC zone signing, key rollovers, secondary DNS synchronization, and Anycast DDoS resilience.
-
-
-
-- **[Verisign Managed DNS & Registry DNSSEC](https://verisign.com)**  
-
-  Global internet infrastructure operator managing `.com` and `.net` root/TLD DNSSEC infrastructure alongside enterprise authoritative DNSSEC hosting.
-
-
-
-- **[Akamai Edge DNS](https://akamai.com)**  
-
-  Cloud-based Anycast authoritative DNS service providing automated DNSSEC signing, high-volume query absorption, and inline DDoS mitigation.
-
-
-
-- **[PowerDNS (Open-Xchange Enterprise Support & Cloud)](https://powerdns.com)**  
-
-  Commercial enterprise distribution and support for the PowerDNS authoritative server, recursor, and dnsdist load balancer with automated live-signing DNSSEC pipelines.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Azure DNS](https://microsoft.com)** | Cloud-native authoritative DNS hosting service supporting standards-compliant DNSSEC zone signing, automated key management, and seamless Azure Resource Manager integration. | $0.50/zone/mo (first 25 zones; $0.10/zone thereafter) + $0.40/million queries (first 1B/mo) | No always-free tier; $200 free trial credit valid for 30 days for new Azure accounts | $331.8B (Microsoft FY2026; Azure >$100B) |
+| **[Amazon Route 53](https://amazon.com)** | Highly available cloud DNS web service supporting DNSSEC signing for public hosted zones backed by AWS KMS Customer Managed Keys (CMKs) and DNSSEC validation for Route 53 Resolver. | $0.50/hosted zone/mo + $0.40/million standard queries | No permanent free tier; hosted zones deleted within 12 hours of creation are not billed, plus free Alias queries to AWS resources (ELB, CloudFront, S3) | $128.73B (AWS FY2025; >$184B Q3 2026 run-rate) |
+| **[IBM NS1 Connect (formerly NS1)](https://ibm.com)** | Enterprise managed DNS and traffic steering platform featuring automated DNSSEC key management, API-driven DS record updates, and Pulsar intelligent routing. | $99–$108/mo (Essentials Plan) | Forever-free Developer Account (5M queries/mo, 500 DNS records, 1 filter chain, 1 monitor) + 30-day full-access free trial | $67.54B (IBM FY2025; $69.87B TTM Q3 2026) |
+| **[Google Cloud DNS](https://google.com)** | Scalable, resilient Anycast DNS service providing managed DNSSEC signing with customizable algorithms (ECDSAP256SHA256, RSASHA256), NSEC3 denial-of-existence, and automatic key rotation. | $0.20–$0.40/zone/mo + $0.40/million standard queries (first 1B/mo) | No always-free tier; $300 free trial credit valid for 90 days for new Google Cloud accounts | $58.71B (Google Cloud FY2025; $30.71B Q3 2026) |
+| **[Akamai Edge DNS](https://akamai.com)** | Cloud-based Anycast authoritative DNS service providing automated DNSSEC signing, high-volume query absorption, and inline DDoS mitigation. | Enterprise annual contracts (typically starting ~$1,000+/mo via sales) | No permanent free tier; no self-serve trial (sales-led PoC evaluations only) | $4.21B (Akamai FY2025; $4.45B FY2026E) |
+| **[Cloudflare DNS & One-Click DNSSEC](https://cloudflare.com)** | Global Anycast authoritative DNS platform offering one-click DNSSEC activation, automatic ECDSA P-256 zone signing, automated key rotation, and DS record provisioning for Cloudflare Registrar domains. | $20–$25/mo per zone (Pro Plan) | Forever-free tier: $0/mo, unlimited queries, unmetered DDoS mitigation, DNSSEC included, up to 200 DNS records/zone, 8-day analytics | $2.17B (Cloudflare FY2025; $2.99B FY2026E) |
+| **[Verisign Managed DNS & Registry DNSSEC](https://verisign.com)** | Global internet infrastructure operator managing `.com` and `.net` root/TLD DNSSEC infrastructure alongside enterprise authoritative DNSSEC hosting. | $10.97/yr wholesale `.com` registry fee (effective Nov 2026; retail managed DNS sold to Neustar in 2018) | No retail free tier or trial (operates critical TLD registry infrastructure for registrars) | $1.66B (Verisign FY2025; $1.76B FY2026E) |
+| **[PowerDNS (Open-Xchange Enterprise Support & Cloud)](https://powerdns.com)** | Commercial enterprise distribution and support for the PowerDNS authoritative server, recursor, and dnsdist load balancer with automated live-signing DNSSEC pipelines. | $0 core open-source; ~$10+/mo on managed marketplaces (e.g., Elestio) or annual Open-Xchange enterprise support contracts | Forever-free GPLv2 open-source self-hosting; live demos/PoCs on request; credit-based trials on third-party marketplaces | ~$56M (€51.8M Open-Xchange parent annual revenue) |
+| **[easyDNS](https://easydns.com)** | Managed authoritative DNS provider supporting automated DNSSEC zone signing, key rollovers, secondary DNS synchronization, and Anycast DDoS resilience. | $20/yr (DNS Standard; 1M queries/mo, 3 Anycast clouds); $40/yr (Pro); $149.50/yr (Enterprise) | No permanent free tier; 30-day free trial across Standard, Pro, and Enterprise plans | Private/Bootstrapped (~300k domains, ~100k paid customers) |
+| **[DNSimple](https://dnsimple.com)** | Developer-friendly DNS hosting and domain registrar platform offering one-click DNSSEC setup, automatic DS record synchronization, and a rich REST API for automated certificate/DANE workflows. | $0/mo base + $0.50/hosted zone/mo (Solo); $19/mo (Solo Pro); $29/mo (Teams) | Solo tier has $0 base fee (50k queries/mo included, $0.50/zone/mo); 30-day free trial on Solo Pro and Teams | ~$3M est. ARR (Private/Bootstrapped) |
 
 
 
