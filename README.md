@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-DNS-Security-Extensions-DNSsec/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-DNS-Security-Extensions-DNSsec?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-DNS-Security-Extensions-DNSsec/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-DNS-Security-Extensions-DNSsec?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -59,81 +59,81 @@ The global **DNS Security & Managed DNS Services** market is estimated at **$4.5
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Pi-hole (with Unbound DNSSEC)](https://github.com/pi-hole/pi-hole)** [![GitHub Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+- **[Pi-hole (with Unbound DNSSEC)](https://github.com/pi-hole/pi-hole)** [![GitHub_Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Widely deployed self-hosted DNS sinkhole and local caching resolver featuring built-in DNSSEC validation flags and native integration with Unbound as a local validating recursor.
 
-- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub_Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
   Popular self-hosted open-source network-wide DNS server and recursive proxy supporting upstream and local DNSSEC validation, DNS-over-HTTPS, and DNS-over-QUIC.
 
-- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
+- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub_Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   CNCF graduated open-source, cloud-native DNS server written in Go featuring a flexible plugin architecture (`dnssec`, `sign`, `forward`) for Kubernetes and dynamic service discovery.
 
-- **[dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)** [![GitHub Stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social&color=white)](https://github.com/DNSCrypt/dnscrypt-proxy/stargazers)  
+- **[dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)** [![GitHub_Stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social&color=white)](https://github.com/DNSCrypt/dnscrypt-proxy/stargazers)  
   Flexible open-source DNS proxy supporting encrypted DNS protocols (DNSCrypt, DoH, Oblivious DoH) and enforcement of DNSSEC-validating upstream servers.
 
-- **[Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub Stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
+- **[Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub_Stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
   Full-featured, cross-platform open-source authoritative and recursive DNS server written in C#/.NET with an intuitive web GUI, one-click DNSSEC zone signing, and automated key rollovers.
 
-- **[miekg/dns (Go DNS Library)](https://github.com/miekg/dns)** [![GitHub Stars](https://img.shields.io/github/stars/miekg/dns?style=social&color=white)](https://github.com/miekg/dns/stargazers)  
+- **[miekg/dns (Go DNS Library)](https://github.com/miekg/dns)** [![GitHub_Stars](https://img.shields.io/github/stars/miekg/dns?style=social&color=white)](https://github.com/miekg/dns/stargazers)  
   De-facto standard open-source DNS library in Go implementing complete wire-format parsing, `RRSIG`/`DNSKEY`/`DS`/`NSEC3` record creation, and cryptographic signing for custom DNS tools.
 
-- **[Blocky](https://github.com/0xERR0R/blocky)** [![GitHub Stars](https://img.shields.io/github/stars/0xERR0R/blocky?style=social&color=white)](https://github.com/0xERR0R/blocky/stargazers)  
+- **[Blocky](https://github.com/0xERR0R/blocky)** [![GitHub_Stars](https://img.shields.io/github/stars/0xERR0R/blocky?style=social&color=white)](https://github.com/0xERR0R/blocky/stargazers)  
   Fast, lightweight open-source DNS proxy and ad-blocker written in Go supporting DNSSEC-validating upstream resolvers, DoH/DoT, and Prometheus metrics.
 
-- **[Hickory DNS (formerly Trust-DNS)](https://github.com/hickory-dns/hickory-dns)** [![GitHub Stars](https://img.shields.io/github/stars/hickory-dns/hickory-dns?style=social&color=white)](https://github.com/hickory-dns/hickory-dns/stargazers)  
+- **[Hickory DNS (formerly Trust-DNS)](https://github.com/hickory-dns/hickory-dns)** [![GitHub_Stars](https://img.shields.io/github/stars/hickory-dns/hickory-dns?style=social&color=white)](https://github.com/hickory-dns/hickory-dns/stargazers)  
   Memory-safe, modern open-source DNS client, recursive resolver, and authoritative server written in Rust featuring native DNSSEC cryptographic validation and signing.
 
-- **[NLnet Labs Unbound](https://github.com/NLnetLabs/unbound)** [![GitHub Stars](https://img.shields.io/github/stars/NLnetLabs/unbound?style=social&color=white)](https://github.com/NLnetLabs/unbound/stargazers)  
+- **[NLnet Labs Unbound](https://github.com/NLnetLabs/unbound)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/unbound?style=social&color=white)](https://github.com/NLnetLabs/unbound/stargazers)  
   Industry-standard validating, recursive, and caching open-source DNS resolver implementing strict DNSSEC chain-of-trust validation, QNAME minimization, and DNS-over-TLS/HTTPS.
 
-- **[PowerDNS Authoritative Server & dnsdist (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub Stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
+- **[PowerDNS Authoritative Server & dnsdist (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
   Flagship open-source authoritative DNS server supporting live on-the-fly DNSSEC signing, Front-Signing (pre-signed zones), automated KSK/ZSK management via `pdnsutil`, SQL/LMDB backends, and the `dnsdist` DNS-aware load balancer.
 
-- **[DNSControl (Stack Exchange)](https://github.com/StackExchange/dnscontrol)** [![GitHub Stars](https://img.shields.io/github/stars/StackExchange/dnscontrol?style=social&color=white)](https://github.com/StackExchange/dnscontrol/stargazers)  
+- **[DNSControl (Stack Exchange)](https://github.com/StackExchange/dnscontrol)** [![GitHub_Stars](https://img.shields.io/github/stars/StackExchange/dnscontrol?style=social&color=white)](https://github.com/StackExchange/dnscontrol/stargazers)  
   Opinionated open-source Domain Specific Language (DSL) and CLI for version-controlling and deploying DNS records and DNSSEC toggles across providers.
 
-- **[OctoDNS (GitHub)](https://github.com/octodns/octodns)** [![GitHub Stars](https://img.shields.io/github/stars/octodns/octodns?style=social&color=white)](https://github.com/octodns/octodns/stargazers)  
+- **[OctoDNS (GitHub)](https://github.com/octodns/octodns)** [![GitHub_Stars](https://img.shields.io/github/stars/octodns/octodns?style=social&color=white)](https://github.com/octodns/octodns/stargazers)  
   Open-source "DNS as Code" tool enabling teams to manage DNS zones, records, and DNSSEC configurations declaratively across multiple providers in Git.
 
-- **[MassDNS](https://github.com/blechschmidt/massdns)** [![GitHub Stars](https://img.shields.io/github/stars/blechschmidt/massdns?style=social&color=white)](https://github.com/blechschmidt/massdns/stargazers)  
+- **[MassDNS](https://github.com/blechschmidt/massdns)** [![GitHub_Stars](https://img.shields.io/github/stars/blechschmidt/massdns?style=social&color=white)](https://github.com/blechschmidt/massdns/stargazers)  
   High-performance DNS stub resolver for bulk lookups and security reconnaissance, capable of resolving millions of domains rapidly.
 
-- **[dnsx (ProjectDiscovery)](https://github.com/projectdiscovery/dnsx)** [![GitHub Stars](https://img.shields.io/github/stars/projectdiscovery/dnsx?style=social&color=white)](https://github.com/projectdiscovery/dnsx/stargazers)  
+- **[dnsx (ProjectDiscovery)](https://github.com/projectdiscovery/dnsx)** [![GitHub_Stars](https://img.shields.io/github/stars/projectdiscovery/dnsx?style=social&color=white)](https://github.com/projectdiscovery/dnsx/stargazers)  
   Fast, multi-purpose DNS toolkit for running multiple DNS queries, validating DNSSEC/record chains, and automating security reconnaissance workflows.
 
-- **[dnspython](https://github.com/rthalley/dnspython)** [![GitHub Stars](https://img.shields.io/github/stars/rthalley/dnspython?style=social&color=white)](https://github.com/rthalley/dnspython/stargazers)  
+- **[dnspython](https://github.com/rthalley/dnspython)** [![GitHub_Stars](https://img.shields.io/github/stars/rthalley/dnspython?style=social&color=white)](https://github.com/rthalley/dnspython/stargazers)  
   Comprehensive open-source DNS toolkit for Python supporting full DNSSEC signature validation, zone transfers (`AXFR`/`IXFR`), dynamic updates, and DoH/DoT queries.
 
-- **[encrypted-dns-server](https://github.com/jedisct1/encrypted-dns-server)** [![GitHub Stars](https://img.shields.io/github/stars/jedisct1/encrypted-dns-server?style=social&color=white)](https://github.com/jedisct1/encrypted-dns-server/stargazers)  
+- **[encrypted-dns-server](https://github.com/jedisct1/encrypted-dns-server)** [![GitHub_Stars](https://img.shields.io/github/stars/jedisct1/encrypted-dns-server?style=social&color=white)](https://github.com/jedisct1/encrypted-dns-server/stargazers)  
   High-performance, easy-to-configure DNSCrypt and DoH server written in Rust with built-in caching, DNSSEC forwarding, and metrics.
 
-- **[DNSViz](https://github.com/dnsviz/dnsviz)** [![GitHub Stars](https://img.shields.io/github/stars/dnsviz/dnsviz?style=social&color=white)](https://github.com/dnsviz/dnsviz/stargazers)  
+- **[DNSViz](https://github.com/dnsviz/dnsviz)** [![GitHub_Stars](https://img.shields.io/github/stars/dnsviz/dnsviz?style=social&color=white)](https://github.com/dnsviz/dnsviz/stargazers)  
   Open-source tool and visualization suite for analyzing and auditing the authentication chain of a DNSSEC-signed domain name, pinpointing broken `DS` delegations and expired signatures.
 
-- **[SoftHSMv2](https://github.com/softhsm/SoftHSMv2)** [![GitHub Stars](https://img.shields.io/github/stars/softhsm/SoftHSMv2?style=social&color=white)](https://github.com/softhsm/SoftHSMv2/stargazers)  
+- **[SoftHSMv2](https://github.com/softhsm/SoftHSMv2)** [![GitHub_Stars](https://img.shields.io/github/stars/softhsm/SoftHSMv2?style=social&color=white)](https://github.com/softhsm/SoftHSMv2/stargazers)  
   Open-source software PKCS#11 Hardware Security Module (HSM) used with Knot DNS, PowerDNS, and OpenDNSSEC to protect DNSSEC private signing keys.
 
-- **[BIND 9 (ISC)](https://github.com/isc-projects/bind9)** [![GitHub Stars](https://img.shields.io/github/stars/isc-projects/bind9?style=social&color=white)](https://github.com/isc-projects/bind9/stargazers)  
+- **[BIND 9 (ISC)](https://github.com/isc-projects/bind9)** [![GitHub_Stars](https://img.shields.io/github/stars/isc-projects/bind9?style=social&color=white)](https://github.com/isc-projects/bind9/stargazers)  
   Pioneering open-source DNS suite providing both authoritative and recursive DNSSEC capabilities, including `dnssec-policy` for completely automated key generation and rollovers.
 
-- **[NLnet Labs NSD (Name Server Daemon)](https://github.com/NLnetLabs/nsd)** [![GitHub Stars](https://img.shields.io/github/stars/NLnetLabs/nsd?style=social&color=white)](https://github.com/NLnetLabs/nsd/stargazers)  
+- **[NLnet Labs NSD (Name Server Daemon)](https://github.com/NLnetLabs/nsd)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/nsd?style=social&color=white)](https://github.com/NLnetLabs/nsd/stargazers)  
   Ultra-fast, lightweight, security-focused authoritative-only open-source DNS server trusted by root and TLD operators for serving DNSSEC-signed zones with minimal memory footprint.
 
-- **[Zonemaster](https://github.com/zonemaster/zonemaster)** [![GitHub Stars](https://img.shields.io/github/stars/zonemaster/zonemaster?style=social&color=white)](https://github.com/zonemaster/zonemaster/stargazers)  
+- **[Zonemaster](https://github.com/zonemaster/zonemaster)** [![GitHub_Stars](https://img.shields.io/github/stars/zonemaster/zonemaster?style=social&color=white)](https://github.com/zonemaster/zonemaster/stargazers)  
   Joint open-source DNS testing framework developed by AFNIC and The Swedish Internet Foundation performing deep health, delegation, and DNSSEC validation audits.
 
-- **[getdns](https://github.com/getdnsapi/getdns)** [![GitHub Stars](https://img.shields.io/github/stars/getdnsapi/getdns?style=social&color=white)](https://github.com/getdnsapi/getdns/stargazers)  
+- **[getdns](https://github.com/getdnsapi/getdns)** [![GitHub_Stars](https://img.shields.io/github/stars/getdnsapi/getdns?style=social&color=white)](https://github.com/getdnsapi/getdns/stargazers)  
   Modern asynchronous DNS API library with native DNSSEC validation, DANE/TLSA verification, and Stubby DNS-over-TLS support.
 
-- **[NLnet Labs `ldns` & `drill`](https://github.com/NLnetLabs/ldns)** [![GitHub Stars](https://img.shields.io/github/stars/NLnetLabs/ldns?style=social&color=white)](https://github.com/NLnetLabs/ldns/stargazers)  
+- **[NLnet Labs `ldns` & `drill`](https://github.com/NLnetLabs/ldns)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/ldns?style=social&color=white)](https://github.com/NLnetLabs/ldns/stargazers)  
   Foundational open-source C library and `drill` diagnostic CLI engineered specifically for DNSSEC debugging, tracing chains of trust (`drill -TD`), and signing zone files (`ldns-signzone`).
 
-- **[Knot DNS & Knot Resolver](https://github.com/CZ-NIC/knot)** [![GitHub Stars](https://img.shields.io/github/stars/CZ-NIC/knot?style=social&color=white)](https://github.com/CZ-NIC/knot/stargazers)  
+- **[Knot DNS & Knot Resolver](https://github.com/CZ-NIC/knot)** [![GitHub_Stars](https://img.shields.io/github/stars/CZ-NIC/knot?style=social&color=white)](https://github.com/CZ-NIC/knot/stargazers)  
   High-performance, authoritative-only open-source DNS server developed by CZ.NIC featuring fully automated DNSSEC signing, zero-downtime key rollovers, NSEC3, and PKCS#11 HSM support.
 
-- **[OpenDNSSEC](https://github.com/opendnssec/opendnssec)** [![GitHub Stars](https://img.shields.io/github/stars/opendnssec/opendnssec?style=social&color=white)](https://github.com/opendnssec/opendnssec/stargazers)  
+- **[OpenDNSSEC](https://github.com/opendnssec/opendnssec)** [![GitHub_Stars](https://img.shields.io/github/stars/opendnssec/opendnssec?style=social&color=white)](https://github.com/opendnssec/opendnssec/stargazers)  
   Dedicated open-source turnkey DNSSEC signing engine acting as a bump-in-the-wire signer that automates key lifecycle management, HSM integration (PKCS#11), and zone signing.
 
 ---
